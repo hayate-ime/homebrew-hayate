@@ -1,7 +1,7 @@
 # Hayate の Homebrew cask。version と sha256 は .github/workflows/bump.yml が書き換える。
 cask "hayate" do
-  version "0.1.34"
-  sha256 "101e1ee79baaace8478b76be72040ab07ddf2a4f72bab2500138b078f65a81ff"
+  version "0.1.35"
+  sha256 "bfa17d096800a5c29692536e7a77d5ab5ad7e6d9a22c11361bf9a5f4a429c6b8"
 
   url "https://downloads.hayate.im/Hayate-#{version}.pkg"
   name "Hayate"
